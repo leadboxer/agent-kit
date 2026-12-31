@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "leadboxer": { "url": "https://mcp.leadboxer.com/mcp" },
+    "leadboxer-docs": { "url": "https://developers.leadboxer.com/mcp" }
+  }
+}
