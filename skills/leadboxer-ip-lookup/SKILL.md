@@ -29,7 +29,7 @@ IPv4 and IPv6 both work. A shortened answer:
 
 - **`ipDomain` is missing when no company was found.** The status is still 200. Test for `ipDomain`, not for the status. This happens a lot: home and mobile connections have no company.
 - `ipOrganization` can be missing while `ipDomain` is there. Fall back to the domain for the name.
-- `ipUsageType`: `COM` company, `EDU` education, `GOV` government, `ISP`, `MOB` and `ISP/MOB` providers, `DCH` hosting. Skip `DCH` if you only want office visitors. Treat unknown values as unknown.
+- `ipUsageType`: `COM` company, `EDU` education, `GOV` government, `ISP`, `MOB` and `ISP/MOB` providers, `DCH` data centre. Skip `DCH` if you only want office visitors. Treat unknown values as unknown.
 - The answer has no industry or size. For those, send `ipDomain` to `GET /v1/domain-lookup?domain=...`.
 
 ## Rules to build in
